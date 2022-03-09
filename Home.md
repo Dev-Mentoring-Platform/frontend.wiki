@@ -1,1 +1,2 @@
-Welcome to the frontend wiki!
+- [Backend API Documentation](http://13.125.233.234:8080/swagger-ui.html)
+- [UI Design](https://www.figma.com/file/PqNMKztz4qVVoHKLpLcNpS/Mentoridge?node-id=0%3A1)
